@@ -1,15 +1,102 @@
-*.swp
-linkedin_user_scraper.egg-info
-linkedin_scraper.egg-info
-dist
-build
-__pycache__
-*.pyc
-chromedriver
-.DS_Store
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+linkedin_user_scraper.egg-info/
+linkedin_scraper.egg-info/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
 .vscode/
-.env/
-scrape.py
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.pkl
+*.pickle
+linkedin_cookies.json
+config.json
 creds.json
-venv
+logs/
+output/
+data/
+chromedriver
+geckodriver
+*.exe
+scrape.py
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
 *.zip
+
+# Screenshots and scraped data
+screenshots/
+scraped_data/
+*.csv
+*.xlsx
+students_only_*/
+all_schools_students_scraper.py
+quick_test.py
